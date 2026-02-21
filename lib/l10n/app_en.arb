@@ -1,0 +1,20 @@
+{
+  "theme": "Theme",
+  "langauge": "Language",
+  "theme": "Theme",
+  "go_to_home": "Go To Home",
+  "home": "Home",
+  "dark": "Dark",
+  "light": "Light",
+  "english": "English",
+  "arabic": "Arabic",
+  "general": "General",
+  "business": "Business",
+  "sports": "Sports",
+  "entertainment": "Entertainment",
+  "health": "Health",
+  "science": "Science",
+  "technology": "Technology",
+  "view_all": "View All"
+
+}
